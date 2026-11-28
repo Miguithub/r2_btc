@@ -1,0 +1,22 @@
+[
+  {
+    "repo": "r2_btc",
+    "path": "notebooks/LSTM_10seg_2325_v1.ipynb",
+    "source_name": "LSTM_10seg_2325_v1.ipynb",
+    "source_id": "1xR3Nss5z0g-PPlC9nOTr1mfIahsef8dv",
+    "modified": "2026-11-11T21:41:08.461Z",
+    "source_sha256": "35f3fb8e237c2bf4e518dac7e70d2d98442f180ec5bbcf3796f0ed7f6410136b",
+    "published_sha256": "77d81d8a2ca1f8aec5823621e665a9517f585847703d4c7774627072b73588e3",
+    "outputs_removed": true
+  },
+  {
+    "repo": "r2_btc",
+    "path": "notebooks/BTC_LSTM_r2_5s_v1.ipynb",
+    "source_name": "BTC_LSTM_r2_5s_v1.ipynb",
+    "source_id": "1HpmQAHFZ7yV_eSI0nYsFNXHOMBIUGvY3",
+    "modified": "2026-11-09T11:54:34.702Z",
+    "source_sha256": "670d66d8230a2c8fdae437d9ad86dd797b15321d8b77d8134c5d83171c8e2178",
+    "published_sha256": "fb9cda7fd00e09a0e51eab944697fe376cb6b9686b87cd70578b283c14afa7ba",
+    "outputs_removed": true
+  }
+]

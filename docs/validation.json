@@ -1,0 +1,22 @@
+{
+  "review_date": "2026-11-27",
+  "scope": "default branch files and imported notebook snapshots",
+  "method": "JSON format and Python AST parsing; standard one-line notebook magics excluded from AST",
+  "full_dataset_execution": false,
+  "files": [
+    {
+      "repo": "r2_btc",
+      "path": "notebooks/BTC_LSTM_r2_5s_v1.ipynb",
+      "checked": 11,
+      "skipped": [],
+      "errors": []
+    },
+    {
+      "repo": "r2_btc",
+      "path": "notebooks/LSTM_10seg_2325_v1.ipynb",
+      "checked": 11,
+      "skipped": [],
+      "errors": []
+    }
+  ]
+}
