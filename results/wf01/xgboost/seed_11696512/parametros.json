@@ -1,0 +1,1 @@
+{"cfg": {"length": 48, "scaler": "robust", "wave": true, "fourier": true, "fit_cap": 12000, "orders": [1, 2, 5, 10], "shap_cap": 1000, "memory": false, "rich": false, "seed": 11696512}, "ranges": {"train": [8225280, 8484480], "val": [8484480, 8501760], "walkforward": [8501760, 8510400]}}

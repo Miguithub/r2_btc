@@ -1,0 +1,15 @@
+# Dependencies used by the frozen notebook; original versions were NOT recorded.
+# This is intentionally not labelled a historical lockfile.
+# Install in an isolated environment and retain pip freeze for every new run.
+numpy
+pandas
+scipy
+scikit-learn
+duckdb
+pyarrow
+PyWavelets
+arch
+xgboost
+torch
+matplotlib
+shap

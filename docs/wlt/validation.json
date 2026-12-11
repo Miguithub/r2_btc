@@ -1,0 +1,29 @@
+{
+  "verified_date": "2026-12-11",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Windows"
+  },
+  "checks": {
+    "original_notebook_sha256": "PASS",
+    "archived_file_hashes": 229,
+    "metric_tables": 110,
+    "metric_rows": 3960,
+    "parameter_files": 111,
+    "xgboost_seeds": 8,
+    "headline_origins_per_seed": 8280,
+    "unit_tests_passed": 5,
+    "results_notebook_executed": "PASS (standard-library offline execution)",
+    "frozen_code_syntax": "PASS (notebook setup magics removed for compilation)",
+    "deterministic_report": "PASS",
+    "oof_index_purge_rows": 5
+  },
+  "not_performed": [
+    "Full model training",
+    "Independent metric recomputation from prediction Parquets",
+    "Historical environment reconstruction",
+    "End-to-end no-leakage certification",
+    "Input Parquet download or schema inspection"
+  ],
+  "data_identity_note": "Author supplied a different later 2023–2026 dataset; both inputs are recorded separately."
+}

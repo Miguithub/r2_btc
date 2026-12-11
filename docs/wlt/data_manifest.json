@@ -1,0 +1,33 @@
+{
+  "name": "BTC_1s_2023_2025.parquet",
+  "url": "https://drive.google.com/file/d/1wTNpf89uUomVz29wvzAebnc7kPgGYA-K/view?usp=drivesdk",
+  "id": "1wTNpf89uUomVz29wvzAebnc7kPgGYA-K",
+  "bytes": 4370269819,
+  "sha256": "4e1036916447db53b669d10547ff247e5256a04ad8168ad2511a3ef42de676c9",
+  "md5": "051a401d6952e5c40a7e616c5d201cd7",
+  "modified_time": "2026-10-15T22:22:56.617Z",
+  "access": "private; the observer needs permission from the owner",
+  "schema_required": {
+    "timestamp": "timestamp or numeric epoch with explicit TIME_UNIT",
+    "close": "strictly positive price",
+    "volume": "nonnegative volume"
+  },
+  "optional": [
+    "spread",
+    "bid",
+    "ask"
+  ],
+  "training_execution_verified": false,
+  "identity_note": "Current Drive file matches historical configured path/name and predates the run; no input-content checksum was saved during the original run, so historical byte identity is not independently proven.",
+  "user_supplied_alternative": {
+    "name": "BTCUSDT-1s-merged-2023-04-to-2026-10.parquet",
+    "id": "1Dmijj01bQB-tbCduJvAveTajIt9MG-na",
+    "url": "https://drive.google.com/file/d/1Dmijj01bQB-tbCduJvAveTajIt9MG-na/view?usp=drivesdk",
+    "bytes": 5490398195,
+    "sha256": "b7a6a9c94c1a2a87a98a1db58e10e3b1c929e8f7057b6e21d7e9b9f7f5823be7",
+    "md5": "02236db2a4c9763db2c59a1278e1040b",
+    "modified_time": "2026-11-27T06:31:22.535Z",
+    "access": "private",
+    "status": "Different dataset, supplied on 2026-12-11. Not a drop-in reproduction input for the archived run; requires a new experiment and explicit column mapping."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "master": {
+    "build_cache": true,
+    "fit": true,
+    "walkforward": true,
+    "compare": true,
+    "shap": true,
+    "save": true,
+    "gpu": true,
+    "families": [
+      "1s",
+      "10s"
+    ],
+    "strides": [
+      1
+    ],
+    "seeds": [
+      949748922,
+      493554503,
+      940666072,
+      1019895962,
+      160034707,
+      11696512,
+      332232024,
+      983379025
+    ],
+    "folds": 20,
+    "memory_gb": 8,
+    "threads": 4
+  },
+  "switch": {
+    "persistencia": true,
+    "garch": true,
+    "xgboost": true,
+    "mem_cruzada": true,
+    "rica_cruzada": true,
+    "multiescala": true,
+    "puro": true,
+    "1A": true,
+    "1B": true,
+    "1C": true,
+    "2A": true,
+    "2B": true,
+    "2C": true,
+    "3A": true,
+    "3B": true,
+    "3C": true,
+    "3D": true,
+    "4A": true,
+    "4B": true
+  },
+  "t": 259200,
+  "val": 17280,
+  "evaluation": 8640,
+  "inner": 4,
+  "rolling": 60,
+  "source": "/content/drive/MyDrive/Neural/BTC/LSTM+/BTC_1s_2023_2025.parquet"
+}

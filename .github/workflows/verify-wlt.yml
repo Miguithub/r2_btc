@@ -1,0 +1,19 @@
+name: Verify frozen WLT research
+on:
+  push:
+    paths: ['notebooks/frozen/**', 'notebooks/Wlt_Lstm_results.ipynb', 'results/**', 'reports/**', 'scripts/**', 'tests/**', 'docs/wlt/**', '.github/workflows/verify-wlt.yml']
+  pull_request:
+    paths: ['notebooks/frozen/**', 'notebooks/Wlt_Lstm_results.ipynb', 'results/**', 'reports/**', 'scripts/**', 'tests/**', 'docs/wlt/**', '.github/workflows/verify-wlt.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python scripts/reproduce_report.py --check
+      - run: python -m unittest discover -s tests -v

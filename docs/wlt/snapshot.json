@@ -1,0 +1,28 @@
+{
+  "captured_date": "2026-12-11",
+  "notebook": {
+    "path": "notebooks/frozen/Wlt_Lstm_2325_v1.ipynb",
+    "source": "https://colab.research.google.com/drive/1SfE6Uo6hwj4_SJupUOdiVVjPfzbOyi5b",
+    "sha256": "89501734a48698cf084864c02b9e6e949b83013e161e0229ab6850004309a2a0",
+    "bytes": 366443,
+    "modified_time": "2026-11-15T05:18:04.186Z",
+    "preserved": "original bytes including stored outputs; no training rerun"
+  },
+  "run": "20261114T051951360931Z",
+  "observed_family": "1s",
+  "observed_folds": [
+    "wf01"
+  ],
+  "planned_folds": 20,
+  "planned_families": [
+    "1s",
+    "10s"
+  ],
+  "recorded_environment": {
+    "python": "3.13 (from saved warning path; patch version unknown)",
+    "gpu": "T4 (notebook metadata; CUDA and driver versions unknown)",
+    "package_versions": null
+  },
+  "scope": "Archived metric CSVs and parameter JSONs; prediction Parquets are indexed in source_inventory.json but not bundled; source data remain external.",
+  "retraining_reproducibility": "not certified; exact historical dependency versions absent; source is access restricted"
+}
